@@ -1,0 +1,13 @@
+{
+  "executionId": "bce7c1e7-de5d-4ef4-90ce-3d43611e932d",
+  "executionDate": "2026-03-05T11:26:08.025Z",
+  "environment": "local",
+  "modelUsed": "openai/gpt-4.1-mini",
+  "targetUrl": "https://www.saucedemo.com",
+  "automationTool": "Playwright",
+  "browser": "chrome",
+  "headlessMode": "UI",
+  "totalScenarios": 5,
+  "passed": 4,
+  "failed": 1
+}
